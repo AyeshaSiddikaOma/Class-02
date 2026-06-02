@@ -1,0 +1,37 @@
+
+  /* global selector */
+
+    *{
+        margin:0;
+        padding:0;
+      }
+      /* tag selector */
+      h2{
+      color:blue;
+      background-color:lightblue
+      }
+    
+      /* class selector */
+      .yellow{
+        color:yellow;
+        background-color:teal;
+      }
+      /* id selector */
+      #brown{
+        color:brown;
+        background-color: beige;
+      }
+      h3{
+        background-image: linear-gradient(to top, green, #810444, pink, #d79500, #a8eb12);
+        background-clip: text;
+        -webkit-backgroun-clip:text;
+        color:transparent;
+        font-size: 40px;
+        text-decoration: 10px solid red underline;
+        
+      }
+      .box{
+        width:100px;
+        height:100px;
+        background-color:teal;
+      }
